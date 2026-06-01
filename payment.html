@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: url("payment-bg.jpg") no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+        }
+        .container {
+            margin-top: 50px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            display: inline-block;
+            border-radius: 10px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+        .confirm { background: green; color: white; }
+        .cancel { background: red; color: white; }
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Enter Payment Details</h1>
+
+<div class="container">
+    <p><strong>Movie:</strong> Selected Movie</p>
+    <p><strong>Show Time:</strong> Selected Time</p>
+    <p><strong>Price:</strong> ₹250</p>
+
+    <input type="text" placeholder="Cardholder Name" required>
+    <input type="text" placeholder="Card Number" required>
+    <input type="text" placeholder="Expiry Date (MM/YY)" required>
+    <input type="text" placeholder="CVV" required>
+
+    <a href="confirmation.html?status=confirmed"><button class="confirm">Confirm Payment</button></a>
+    <a href="confirmation.html?status=canceled"><button class="cancel">Cancel</button></a>
+</div>
+
+</body>
+</html>
